@@ -1,0 +1,1 @@
+Whenever police follow-up at a site pending EPA abatement, I need all lead agencies alerted. And I need community stakeholders to not interfere in the obligations to the **state emergency plan**. Thank you. 
